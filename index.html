@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Beauty - Maquiagens</title>
+    <link rel="stylesheet" href="arquivos/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Glow Beauty</div>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Produtos</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" id="cart-toggle">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Realce sua beleza natural</h1>
+            <p>Descubra nossa coleção exclusiva de maquiagens de alta performance.</p>
+            <a href="#produtos" class="btn">Ver Produtos</a>
+        </div>
+    </section>
+
+    <main id="produtos">
+        <h2>Nossos Queridinhos</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="product-thumb">✨</div>
+                <h3>Iluminador Líquido</h3>
+                <p class="price">R$ 59,90</p>
+                <button class="add-to-cart" data-name="Iluminador Líquido" data-price="59.90">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">💄</div>
+                <h3>Batom Matte Velvet</h3>
+                <p class="price">R$ 39,90</p>
+                <button class="add-to-cart" data-name="Batom Matte Velvet" data-price="39.90">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">👁️</div>
+                <h3>Paleta de Sombras Nude</h3>
+                <p class="price">R$ 89,90</p>
+                <button class="add-to-cart" data-name="Paleta de Sombras Nude" data-price="89.90">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">🧴</div>
+                <h3>Base Hidratante FPS 30</h3>
+                <p class="price">R$ 74,90</p>
+                <button class="add-to-cart" data-name="Base Hidratante FPS 30" data-price="74.90">Adicionar ao Carrinho</button>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <span class="close-cart" id="close-cart">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-msg">Seu carrinho está vazio.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">Total: <span id="cart-total">R$ 0,00</span></div>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Glow Beauty. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="arquivos/script.js"></script>
+</body>
+</html>
